@@ -1,0 +1,23 @@
+{
+  "overview": "A premium, high-converting agency funnel website with a futuristic dark design. Features a niche selector, problem carousel with swipe support, conversion-focused messaging, and CTAs driving visitors to book a strategy call.",
+  "features": [
+    "Hero section with CTA to Calendly",
+    "Niche selector with 3 interactive cards (Agencies, Coaches, Local Businesses)",
+    "Swipeable problem carousel (3 slides)",
+    "Identification, Transition, Solution, Trust & Objections sections",
+    "Scroll-triggered fade-in animations",
+    "Hover glow effects on interactive elements",
+    "Fully responsive mobile-first layout",
+    "Dark futuristic design (#0A0A0A + #00F0FF accent)"
+  ],
+  "category": "marketing",
+  "tags": [
+    "landing-page",
+    "funnel",
+    "conversion",
+    "agency",
+    "dark-theme",
+    "animated"
+  ],
+  "last_updated": "2026-05-02T06:27:32.326Z"
+}
